@@ -2,11 +2,21 @@
 
 A responsive, local-first study planner built with plain HTML, CSS and JavaScript.
 
+
 ## Run it
-1. Extract the ZIP.
-2. Open the `StudySprint` folder in Acode (or VS Code).
-3. Open `index.html` in a browser to use the app.
-4. For the best experience on a laptop, use Chrome or Edge.
+
+## How to Run
+
+### Option 1: Run Locally
+1. Download the repository as a ZIP file.
+2. Extract the ZIP file.
+3. Open the extracted folder.
+4. Open `index.html` in a web browser.
+
+### Option 2: Use the Live Website
+Visit the deployed StudySprint website: [Add GitHub Pages link here]
+
+&. For the best experience on a laptop, use Chrome or Edge.
 
 No build step, account, API key, server, or paid service is required. After the files have been opened once, the app itself does not need an internet connection. The optional Google Fonts import in `style.css` falls back to system fonts offline.
 
